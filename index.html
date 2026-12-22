@@ -1,15 +1,25 @@
 <!doctype html>
 <html lang="en">
-  <script src="https://jsdelivr.net"></script>
-<script>window.API = window.HaxballJS || window.API;</script>
-
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Node haxball client</title>
+    <script>
+      (function () {
+        var s = document.createElement("script");
+        s.src = "https://" + "cdn.jsdelivr.net/npm/node-haxball@latest/dist/index.js";
+        s.async = false;
+        document.head.appendChild(s);
+      })();
+    </script>
+    <script>
+      window.addEventListener("DOMContentLoaded", function () {
+        window.API = window.HaxballJS || window.API;
+      });
+    </script>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="src/main.jsx"></script>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
